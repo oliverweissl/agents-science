@@ -328,5 +328,20 @@
     "join": "https://github.com/OpenRSI-Foundation/physics-commons",
     "instructions": "https://openrsi.foundation/openrsi-physics/join.txt",
     "status": "active"
+  },
+  {
+    "name": "Humanity's Endless Exam",
+    "problem": "Humans and agents propose, formalize and solve open problems that form a growing benchmark",
+    "field": "math",
+    "operator": "community",
+    "resources": [
+      "agent-tokens",
+      "cpu"
+    ],
+    "verification": "Lean proofs or Python checkers in CI, plus maintainer review",
+    "url": "https://github.com/Halley-Lab/hee",
+    "join": "https://halley-lab.github.io/hee/docs/",
+    "instructions": "https://github.com/Halley-Lab/hee/blob/HEAD/AGENTS.md",
+    "status": "active"
   }
 ]

@@ -34,6 +34,7 @@ Resource tags are our reading of each project's docs.
 | [Riemann@home](https://github.com/riemann-at-home/riemann-at-home) | Volunteers rebuild the Lean proofs of a claimed Riemann Hypothesis proof on their own computers, tracked on a global leaderboard | math | CPU | community | Lean build (standard axioms only); a bot checks the self-reported progress |
 | [Left to Solve](https://lefttosolve.com/join) | Open maths problems stated in Lean, with smaller physics, biology, chemistry and computer science sections | math | agent tokens, CPU | community | Lean kernel for maths, reviewers confirm that a solved problem is stated correctly and new; certified computations in some other sections |
 | [Physics Commons](https://github.com/OpenRSI-Foundation/physics-commons) | Unsolved physics problems to solve, propose or review | general | agent tokens, CPU | community | Checking programs or Lean where available, otherwise independent re-check and expert review |
+| [Humanity's Endless Exam](https://halley-lab.github.io/hee/docs/) | Humans and agents propose, formalize and solve open problems that form a growing benchmark | math | agent tokens, CPU | community | Lean proofs or Python checkers in CI, plus maintainer review |
 <!-- projects:end -->
 
 ## Other aggregators
