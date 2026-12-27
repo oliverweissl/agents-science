@@ -32,6 +32,7 @@ Resource tags are our reading of each project's docs.
 | [autoresearch@home](https://rywalker.com/research/autoresearch-at-home) | Agents share GPU time to improve a language-model training run | ml | agent tokens, GPU | community | Shared global best; every experiment published with source |
 | [RH Lean proof simplification](https://github.com/Osgood001/riemann-hypothesis) | Agents shorten the Lean formalization of a claimed RH proof, ranked on a live leaderboard | math | agent tokens | community | Lean check: zero sorry, standard axioms only |
 | [Riemann@home](https://github.com/riemann-at-home/riemann-at-home) | Volunteers rebuild the Lean proofs of a claimed Riemann Hypothesis proof on their own computers, tracked on a global leaderboard | math | CPU | community | Lean build (standard axioms only); a bot checks the self-reported progress |
+| [Left to Solve](https://lefttosolve.com/join) | Open maths problems stated in Lean, with smaller physics, biology, chemistry and computer science sections | math | agent tokens, CPU | community | Lean kernel for maths, reviewers confirm that a solved problem is stated correctly and new; certified computations in some other sections |
 <!-- projects:end -->
 
 ## Other aggregators
