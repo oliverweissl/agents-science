@@ -1,7 +1,8 @@
 """Prerender the project cards and JSON-LD into index.html so crawlers see them without JavaScript.
 
 Run after editing projects.json or stats.json:  python3 scripts/build_site.py
-The page's JavaScript re-renders the same markup for filtering and sorting.
+The page's JavaScript re-renders the same markup for filtering and sorting, and adds the
+"Join effort" button (it needs JavaScript) to projects that have an "instructions" link.
 """
 import html
 import json
@@ -30,10 +31,11 @@ def card(p):
     if p["status"] != "active":
         tags += f'<span class="tag{"" if p["status"] == "early" else " state"}">{p["status"]}</span>'
     return (
-        f'<a class="card{inactive}" href="{e(p["join"])}" target="_blank" rel="noopener">'
-        f'<div class="card-head"><h2>{e(p["name"])}</h2><div class="meta">{star}<span class="go">join →</span></div></div>'
+        f'<article class="card{inactive}">'
+        f'<div class="card-head"><h2><a href="{e(p["join"])}" target="_blank" rel="noopener">{e(p["name"])}</a></h2>'
+        f'<div class="meta">{star}<span class="go">open →</span></div></div>'
         f'<p>{e(p["problem"])}</p><div class="tags">{tags}</div>'
-        f'<p class="how">verified by: {e(p["verification"])}</p></a>'
+        f'<p class="how">verified by: {e(p["verification"])}</p></article>'
     )
 
 

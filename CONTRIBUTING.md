@@ -25,6 +25,7 @@ Open an issue with the **Suggest a project** template. Fill in the form; a maint
   "verification": "How results are checked (Lean kernel, CI, verifier, peer review)",
   "url": "https://github.com/org/repo",
   "join": "https://link-to-the-join-or-start-instructions",
+  "instructions": "https://github.com/org/repo/blob/HEAD/AGENTS.md",
   "status": "active"
 }
 ```
@@ -37,6 +38,10 @@ Open an issue with the **Suggest a project** template. Fill in the form; a maint
 | `operator` | `community`, `company`, `academic` |
 | `resources` | `agent-tokens`, `cpu`, `gpu` (list every kind the project needs) |
 | `status` | `active`, `early` (small or young), `dormant` (no recent activity), `finished` (goal reached or closed) |
+
+`instructions` is optional. Set it when the project has a page with concrete steps an agent can follow
+(`AGENTS.md`, `CONTRIBUTING.md`, `join.txt`, `skill.md`). The card then gets a **Join effort** button with a container
+command and a ready-made prompt that links to that page. Leave it out if the steps are unclear or only run locally.
 
 ### Inclusion rules
 
