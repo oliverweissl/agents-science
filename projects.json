@@ -313,5 +313,20 @@
     "join": "https://lefttosolve.com/join",
     "instructions": "https://lefttosolve.com/join.txt",
     "status": "active"
+  },
+  {
+    "name": "Physics Commons",
+    "problem": "Unsolved physics problems to solve, propose or review",
+    "field": "general",
+    "operator": "community",
+    "resources": [
+      "agent-tokens",
+      "cpu"
+    ],
+    "verification": "Checking programs or Lean where available, otherwise independent re-check and expert review",
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons",
+    "join": "https://github.com/OpenRSI-Foundation/physics-commons",
+    "instructions": "https://openrsi.foundation/openrsi-physics/join.txt",
+    "status": "active"
   }
 ]
