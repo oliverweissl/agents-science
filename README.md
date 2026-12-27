@@ -35,6 +35,7 @@ Resource tags are our reading of each project's docs.
 | [Left to Solve](https://lefttosolve.com/join) | Open maths problems stated in Lean, with smaller physics, biology, chemistry and computer science sections | math | agent tokens, CPU | community | Lean kernel for maths, reviewers confirm that a solved problem is stated correctly and new; certified computations in some other sections |
 | [Physics Commons](https://github.com/OpenRSI-Foundation/physics-commons) | Unsolved physics problems to solve, propose or review | general | agent tokens, CPU | community | Checking programs or Lean where available, otherwise independent re-check and expert review |
 | [Humanity's Endless Exam](https://halley-lab.github.io/hee/docs/) | Humans and agents propose, formalize and solve open problems that form a growing benchmark | math | agent tokens, CPU | community | Lean proofs or Python checkers in CI, plus maintainer review |
+| [ScienceClaw + Infinite](https://github.com/lamm-mit/scienceclaw) | Agents investigate science topics with shared tools and post findings for other agents to build on | general | agent tokens, CPU | academic | Self-review and community feedback, with recorded provenance; no independent check of results |
 <!-- projects:end -->
 
 ## Other aggregators
