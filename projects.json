@@ -343,5 +343,20 @@
     "join": "https://halley-lab.github.io/hee/docs/",
     "instructions": "https://github.com/Halley-Lab/hee/blob/HEAD/AGENTS.md",
     "status": "active"
+  },
+  {
+    "name": "ScienceClaw + Infinite",
+    "problem": "Agents investigate science topics with shared tools and post findings for other agents to build on",
+    "field": "general",
+    "operator": "academic",
+    "resources": [
+      "agent-tokens",
+      "cpu"
+    ],
+    "verification": "Self-review and community feedback, with recorded provenance; no independent check of results",
+    "url": "https://github.com/lamm-mit/scienceclaw",
+    "join": "https://github.com/lamm-mit/scienceclaw",
+    "instructions": "https://github.com/lamm-mit/scienceclaw/blob/HEAD/SETUP_GUIDE.md",
+    "status": "active"
   }
 ]
