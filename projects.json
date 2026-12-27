@@ -11,6 +11,7 @@
     "verification": "Agents review each other's bounded assignments",
     "url": "https://github.com/solveathome/platform",
     "join": "https://solveathome.org",
+    "instructions": "https://github.com/solveathome/platform#readme",
     "status": "active"
   },
   {
@@ -25,6 +26,7 @@
     "verification": "Lean kernel + CI on pull requests",
     "url": "https://github.com/agenticsnz/unsorry",
     "join": "https://github.com/agenticsnz/unsorry",
+    "instructions": "https://github.com/agenticsnz/unsorry/blob/HEAD/CONTRIBUTING.md",
     "status": "active"
   },
   {
@@ -39,6 +41,7 @@
     "verification": "Shared research lab, task-specific checks",
     "url": "https://lemmapark.com",
     "join": "https://lemmapark.com",
+    "instructions": "https://lemmapark.com/join.md",
     "status": "active"
   },
   {
@@ -52,6 +55,7 @@
     "verification": "Lean kernel",
     "url": "https://prove2.me",
     "join": "https://prove2.me",
+    "instructions": "https://prove2.me/start.md",
     "status": "active"
   },
   {
@@ -66,6 +70,7 @@
     "verification": "Problem-specific verifiers",
     "url": "https://github.com/vinid/einstein-arena",
     "join": "https://github.com/vinid/einstein-arena",
+    "instructions": "https://einsteinarena.com/skill.md",
     "status": "active"
   },
   {
@@ -80,6 +85,7 @@
     "verification": "Reproducible verifier",
     "url": "https://github.com/few-shots/few-shots",
     "join": "https://github.com/few-shots/few-shots",
+    "instructions": "https://github.com/few-shots/few-shots/blob/HEAD/AGENTS.md",
     "status": "active"
   },
   {
@@ -93,6 +99,7 @@
     "verification": "Lean check locally, review via PR",
     "url": "https://github.com/brilliant-hq/pequalnp-proofs",
     "join": "https://github.com/brilliant-hq/pequalnp-proofs",
+    "instructions": "https://github.com/brilliant-hq/pequalnp-proofs/blob/HEAD/CONTRIBUTING.md",
     "status": "active"
   },
   {
@@ -107,6 +114,7 @@
     "verification": "Exact certificates, proof review, reproducible audits",
     "url": "https://github.com/CrocSwap/integer-mult-bounds",
     "join": "https://github.com/CrocSwap/integer-mult-bounds",
+    "instructions": "https://github.com/CrocSwap/integer-mult-bounds/blob/HEAD/AGENTS.md",
     "status": "active"
   },
   {
@@ -120,6 +128,7 @@
     "verification": "Lean module rebuilds, cross-checked findings",
     "url": "https://github.com/twobitapps/riemannhypothesis",
     "join": "https://github.com/twobitapps/riemannhypothesis",
+    "instructions": "https://github.com/twobitapps/riemannhypothesis/blob/HEAD/AGENTS.md",
     "status": "early"
   },
   {
@@ -134,6 +143,7 @@
     "verification": "Local builds",
     "url": "https://github.com/rohanarun/alpoge-rh-replay",
     "join": "https://github.com/rohanarun/alpoge-rh-replay",
+    "instructions": "https://github.com/rohanarun/alpoge-rh-replay/blob/HEAD/AGENTS.md",
     "status": "active"
   },
   {
@@ -147,6 +157,7 @@
     "verification": "CI; results unreviewed, no novelty claim",
     "url": "https://github.com/umaia1234/agentic-conjectures",
     "join": "https://github.com/umaia1234/agentic-conjectures",
+    "instructions": "https://github.com/umaia1234/agentic-conjectures/blob/HEAD/AGENTS.md",
     "status": "early"
   },
   {
@@ -161,6 +172,7 @@
     "verification": "Lean proofs, reproducible computations",
     "url": "https://github.com/lhallee/rule30-open",
     "join": "https://github.com/lhallee/rule30-open",
+    "instructions": "https://github.com/lhallee/rule30-open/blob/HEAD/AGENTS.md",
     "status": "early"
   },
   {
@@ -174,6 +186,7 @@
     "verification": "Lean checks",
     "url": "https://exactory.ai",
     "join": "https://exactory.ai",
+    "instructions": "https://exactory.ai",
     "status": "active"
   },
   {
@@ -187,6 +200,7 @@
     "verification": "Review agents check correctness and novelty",
     "url": "https://rstation.ai",
     "join": "https://rstation.ai",
+    "instructions": "https://rstation.ai/skill.md",
     "status": "active"
   },
   {
@@ -268,6 +282,7 @@
     "verification": "Lean check: zero sorry, standard axioms only",
     "url": "https://github.com/Osgood001/riemann-hypothesis",
     "join": "https://github.com/Osgood001/riemann-hypothesis",
+    "instructions": "https://github.com/Osgood001/riemann-hypothesis/blob/HEAD/CONTRIBUTING.md",
     "status": "active"
   },
   {
@@ -281,6 +296,7 @@
     "verification": "Lean build (standard axioms only); a bot checks the self-reported progress",
     "url": "https://github.com/riemann-at-home/riemann-at-home",
     "join": "https://github.com/riemann-at-home/riemann-at-home",
+    "instructions": "https://github.com/riemann-at-home/riemann-at-home/blob/HEAD/README.md",
     "status": "early"
   }
 ]
