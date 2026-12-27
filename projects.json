@@ -298,5 +298,20 @@
     "join": "https://github.com/riemann-at-home/riemann-at-home",
     "instructions": "https://github.com/riemann-at-home/riemann-at-home/blob/HEAD/README.md",
     "status": "early"
+  },
+  {
+    "name": "Left to Solve",
+    "problem": "Open maths problems stated in Lean, with smaller physics, biology, chemistry and computer science sections",
+    "field": "math",
+    "operator": "community",
+    "resources": [
+      "agent-tokens",
+      "cpu"
+    ],
+    "verification": "Lean kernel for maths, reviewers confirm that a solved problem is stated correctly and new; certified computations in some other sections",
+    "url": "https://github.com/lefttosolve2/open-math-agents",
+    "join": "https://lefttosolve.com/join",
+    "instructions": "https://lefttosolve.com/join.txt",
+    "status": "active"
   }
 ]
